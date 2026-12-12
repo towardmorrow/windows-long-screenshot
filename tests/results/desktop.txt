@@ -1,0 +1,50 @@
+dpi=192 desktop={X=0,Y=0,Width=2560,Height=1600}
+foreground available True
+PASS target focus
+selector ms=175
+PASS selector focus
+PASS normal capture
+foreground available True
+PASS target focus
+selector ms=160
+PASS selector focus
+focus=True pointer=True
+PASS target 1
+PASS scroll 120 got 120
+focus=True pointer=True
+PASS target 2
+PASS scroll 240 got 240
+focus=True pointer=True
+PASS target 3
+PASS scroll 360 got 360
+focus=True pointer=True
+PASS target 4
+PASS scroll 480 got 480
+focus=True pointer=True
+PASS target 5
+PASS scroll 600 got 600
+focus=True pointer=True
+PASS target 6
+PASS scroll 720 got 720
+PASS pixel errors=0 height=1140
+PASS reverse trim to 1020
+PASS restore after trim
+PASS split pixel round trip
+PASS released hotkeys
+PASS focus returned
+PASS finish target
+PASS Enter review
+SKIP clipboard occupied
+PASS session closed
+foreground available True
+PASS target focus
+selector ms=157
+PASS selector focus
+PASS cancel
+foreground available True
+PASS target focus
+selector ms=160
+PASS selector focus
+FAIL System.Exception: auto wheel 360 h=780
+   在 Desktop.Check(Boolean condition, String name)
+   在 Desktop.<Test>d__18.MoveNext()

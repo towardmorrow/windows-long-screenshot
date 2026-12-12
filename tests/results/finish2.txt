@@ -1,0 +1,3 @@
+initial focus=True
+no focus, stopping
+focus lost

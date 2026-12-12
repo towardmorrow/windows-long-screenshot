@@ -1,0 +1,7 @@
+PASS button visible
+PASS physical bounds
+PASS drag -31
+PASS drag +1
+PASS right reset
+PASS finish
+PASS output pixels
