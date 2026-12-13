@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio user files
+*.user
+*.suo
+*.cache
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+.DS_Store
